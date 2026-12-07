@@ -1,0 +1,84 @@
+{
+  "dataset": {
+    "train_samples": 59598,
+    "test_samples": 14900,
+    "target_rate_train": 0.475485754555522,
+    "target_rate_test": 0.47194630872483223
+  },
+  "feature_engineering_ablation": {
+    "cv_roc_auc_without_custom_features": 0.8477861634351114,
+    "cv_roc_auc_with_custom_features": 0.8477639253681465,
+    "signal_lift": -2.223806696488584e-05
+  },
+  "baseline_model": {
+    "model_type": "Standardized Logistic Regression",
+    "metrics": {
+      "threshold": 0.5,
+      "roc_auc": 0.8316523512530127,
+      "pr_auc": 0.8174292988855909,
+      "precision": 0.7319229097232285,
+      "recall": 0.718287827076223,
+      "f1": 0.7250412689298787,
+      "confusion_matrix": [
+        [
+          6018,
+          1850
+        ],
+        [
+          1981,
+          5051
+        ]
+      ]
+    }
+  },
+  "tuned_model": {
+    "model_type": "LightGBM Classifier",
+    "best_hyperparameters": {
+      "n_estimators": 110,
+      "learning_rate": 0.07,
+      "num_leaves": 28,
+      "min_child_samples": 30,
+      "subsample": 0.9,
+      "colsample_bytree": 0.85
+    },
+    "cv_roc_auc": 0.8490977370397991,
+    "test_metrics_default_threshold": {
+      "threshold": 0.5,
+      "roc_auc": 0.8525079066977136,
+      "pr_auc": 0.8409436319090412,
+      "precision": 0.7457073932169718,
+      "recall": 0.7472980659840728,
+      "f1": 0.7465018822359543,
+      "confusion_matrix": [
+        [
+          6076,
+          1792
+        ],
+        [
+          1777,
+          5255
+        ]
+      ]
+    },
+    "test_metrics_optimal_threshold": {
+      "threshold": 0.3799999999999999,
+      "roc_auc": 0.8525079066977136,
+      "pr_auc": 0.8409436319090412,
+      "precision": 0.6871235367655415,
+      "recall": 0.8597838452787259,
+      "f1": 0.7638178257848525,
+      "confusion_matrix": [
+        [
+          5115,
+          2753
+        ],
+        [
+          986,
+          6046
+        ]
+      ]
+    },
+    "operational_threshold": 0.3799999999999999,
+    "threshold_business_justification": "Selected threshold 0.38 optimizes HR intervention efficiency by enforcing a precision floor (minimizing wasted manager outreach hours) while capturing high-risk leavers."
+  }
+}

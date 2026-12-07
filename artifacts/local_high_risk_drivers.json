@@ -1,0 +1,74 @@
+[
+  {
+    "employee_id": 19402,
+    "attrition_probability": 0.9896,
+    "top_3_drivers": [
+      {
+        "feature": "marital_status_Single",
+        "employee_value": 1.0,
+        "shap_impact": 1.0516,
+        "direction": "INCREASES Attrition Risk (+)"
+      },
+      {
+        "feature": "Job Level_ord",
+        "employee_value": 1.0,
+        "shap_impact": 0.8681,
+        "direction": "INCREASES Attrition Risk (+)"
+      },
+      {
+        "feature": "Work-Life Balance_ord",
+        "employee_value": 1.0,
+        "shap_impact": 0.4783,
+        "direction": "INCREASES Attrition Risk (+)"
+      }
+    ]
+  },
+  {
+    "employee_id": 21863,
+    "attrition_probability": 0.9892,
+    "top_3_drivers": [
+      {
+        "feature": "marital_status_Single",
+        "employee_value": 1.0,
+        "shap_impact": 1.0071,
+        "direction": "INCREASES Attrition Risk (+)"
+      },
+      {
+        "feature": "Job Level_ord",
+        "employee_value": 1.0,
+        "shap_impact": 0.9002,
+        "direction": "INCREASES Attrition Risk (+)"
+      },
+      {
+        "feature": "Work-Life Balance_ord",
+        "employee_value": 1.0,
+        "shap_impact": 0.4528,
+        "direction": "INCREASES Attrition Risk (+)"
+      }
+    ]
+  },
+  {
+    "employee_id": 68353,
+    "attrition_probability": 0.9882,
+    "top_3_drivers": [
+      {
+        "feature": "marital_status_Single",
+        "employee_value": 1.0,
+        "shap_impact": 1.0392,
+        "direction": "INCREASES Attrition Risk (+)"
+      },
+      {
+        "feature": "Job Level_ord",
+        "employee_value": 1.0,
+        "shap_impact": 0.8449,
+        "direction": "INCREASES Attrition Risk (+)"
+      },
+      {
+        "feature": "Work-Life Balance_ord",
+        "employee_value": 2.0,
+        "shap_impact": 0.4447,
+        "direction": "INCREASES Attrition Risk (+)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+feature,mean_abs_shap
+Job Level_ord,0.6969085922823289
+marital_status_Single,0.6872574592331596
+Remote Work_bin,0.4209215105334293
+Work-Life Balance_ord,0.40280352346179166
+Company Reputation_ord,0.28102284165796815
+gender_Male,0.26755394319632725
+commute_strain_score,0.2453242037938548
+Number of Dependents,0.2002940706093446
+burnout_risk_score,0.1813930168988263
+Years at Company,0.17640226621497856
+Number of Promotions,0.16515191998386017
+Job Satisfaction_ord,0.1346027842794051
+Education Level_ord,0.11723560767740657
+marital_status_Married,0.11228575061798245
+Performance Rating_ord,0.09321421339744974
+Distance from Home,0.08042760813353447
+Age,0.07336418365266406
+Company Size_ord,0.04786441116069801
+Monthly Income,0.026431367059232585
+Innovation Opportunities_bin,0.01384817768239237
+Overtime_bin,0.012736302612360327
+promotion_stagnation_ratio,0.009467567044782363
+Company Tenure,0.0076700365047679955
+Employee Recognition_ord,0.00553366717436955
+comp_ratio_to_peer_median,0.005371543892108786
+Leadership Opportunities_bin,0.0034410548640606393
+job_role_Technology,0.0012781662823568368
+job_role_Media,0.0005164950824453426
+early_tenure_flight_risk,0.00041810555418984505
+job_role_Healthcare,0.00036254875965229037
+job_role_Finance,0.0002567103476782518

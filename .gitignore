@@ -1,0 +1,23 @@
+# Python virtual environments
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Raw Data files (strictly excluded from Git as requested)
+data/
+*.csv
+!artifacts/*.csv
+
+# Temporary build / log files
+*.log
+*.tmp
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

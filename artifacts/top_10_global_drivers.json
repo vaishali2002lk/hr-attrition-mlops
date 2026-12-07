@@ -1,0 +1,42 @@
+[
+  {
+    "feature": "Job Level_ord",
+    "mean_abs_shap": 0.6969085922823289
+  },
+  {
+    "feature": "marital_status_Single",
+    "mean_abs_shap": 0.6872574592331596
+  },
+  {
+    "feature": "Remote Work_bin",
+    "mean_abs_shap": 0.4209215105334293
+  },
+  {
+    "feature": "Work-Life Balance_ord",
+    "mean_abs_shap": 0.40280352346179166
+  },
+  {
+    "feature": "Company Reputation_ord",
+    "mean_abs_shap": 0.28102284165796815
+  },
+  {
+    "feature": "gender_Male",
+    "mean_abs_shap": 0.26755394319632725
+  },
+  {
+    "feature": "commute_strain_score",
+    "mean_abs_shap": 0.2453242037938548
+  },
+  {
+    "feature": "Number of Dependents",
+    "mean_abs_shap": 0.2002940706093446
+  },
+  {
+    "feature": "burnout_risk_score",
+    "mean_abs_shap": 0.1813930168988263
+  },
+  {
+    "feature": "Years at Company",
+    "mean_abs_shap": 0.17640226621497856
+  }
+]

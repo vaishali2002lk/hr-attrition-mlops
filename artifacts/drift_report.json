@@ -1,0 +1,297 @@
+{
+  "drift_thresholds": {
+    "psi_green": "< 0.10",
+    "psi_warning": "0.10 - 0.25 (triggers data pipeline audit)",
+    "psi_critical": ">= 0.25 (triggers operational alert & scheduled model retraining)"
+  },
+  "check_1_baseline": {
+    "analysis_label": "Check 1: Baseline Untouched Test vs Train",
+    "reference_rows": 59598,
+    "current_rows": 14900,
+    "features": {
+      "Age": {
+        "type": "Numeric (PSI + KS-Test)",
+        "psi": 0.0022,
+        "p_value": 0.061726,
+        "status": "GREEN"
+      },
+      "Gender": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 0.0002,
+        "p_value": 0.151569,
+        "status": "GREEN"
+      },
+      "Years at Company": {
+        "type": "Numeric (PSI + KS-Test)",
+        "psi": 0.0012,
+        "p_value": 0.257816,
+        "status": "GREEN"
+      },
+      "Job Role": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 0.0002,
+        "p_value": 0.713592,
+        "status": "GREEN"
+      },
+      "Monthly Income": {
+        "type": "Numeric (PSI + KS-Test)",
+        "psi": 0.0007,
+        "p_value": 0.415345,
+        "status": "GREEN"
+      },
+      "Work-Life Balance": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 0.0,
+        "p_value": 0.924133,
+        "status": "GREEN"
+      },
+      "Job Satisfaction": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 0.0005,
+        "p_value": 0.091255,
+        "status": "GREEN"
+      },
+      "Performance Rating": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 0.0003,
+        "p_value": 0.305269,
+        "status": "GREEN"
+      },
+      "Number of Promotions": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 0.0,
+        "p_value": 0.973497,
+        "status": "GREEN"
+      },
+      "Overtime": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 0.0,
+        "p_value": 0.665031,
+        "status": "GREEN"
+      },
+      "Distance from Home": {
+        "type": "Numeric (PSI + KS-Test)",
+        "psi": 0.0008,
+        "p_value": 0.475162,
+        "status": "GREEN"
+      },
+      "Education Level": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 0.0002,
+        "p_value": 0.646499,
+        "status": "GREEN"
+      },
+      "Marital Status": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 0.0,
+        "p_value": 0.804285,
+        "status": "GREEN"
+      },
+      "Number of Dependents": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 0.0009,
+        "p_value": 0.095503,
+        "status": "GREEN"
+      },
+      "Job Level": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 0.0001,
+        "p_value": 0.444065,
+        "status": "GREEN"
+      },
+      "Company Size": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 0.0001,
+        "p_value": 0.591725,
+        "status": "GREEN"
+      },
+      "Company Tenure": {
+        "type": "Numeric (PSI + KS-Test)",
+        "psi": 0.001,
+        "p_value": 0.896969,
+        "status": "GREEN"
+      },
+      "Remote Work": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 0.0,
+        "p_value": 0.99679,
+        "status": "GREEN"
+      },
+      "Leadership Opportunities": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 0.0,
+        "p_value": 0.869086,
+        "status": "GREEN"
+      },
+      "Innovation Opportunities": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 0.0,
+        "p_value": 0.630711,
+        "status": "GREEN"
+      },
+      "Company Reputation": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 0.0003,
+        "p_value": 0.301978,
+        "status": "GREEN"
+      },
+      "Employee Recognition": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 0.0004,
+        "p_value": 0.226063,
+        "status": "GREEN"
+      }
+    },
+    "summary": {
+      "total_features": 22,
+      "green": 22,
+      "warning": 0,
+      "critical": 0
+    }
+  },
+  "check_2_simulated_drift": {
+    "analysis_label": "Check 2: Simulated Drifted Batch",
+    "reference_rows": 59598,
+    "current_rows": 14900,
+    "features": {
+      "Age": {
+        "type": "Numeric (PSI + KS-Test)",
+        "psi": 0.0022,
+        "p_value": 0.061726,
+        "status": "GREEN"
+      },
+      "Gender": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 0.0002,
+        "p_value": 0.151569,
+        "status": "GREEN"
+      },
+      "Years at Company": {
+        "type": "Numeric (PSI + KS-Test)",
+        "psi": 0.0012,
+        "p_value": 0.257816,
+        "status": "GREEN"
+      },
+      "Job Role": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 0.0002,
+        "p_value": 0.713592,
+        "status": "GREEN"
+      },
+      "Monthly Income": {
+        "type": "Numeric (PSI + KS-Test)",
+        "psi": 1.1918,
+        "p_value": 0.0,
+        "status": "CRITICAL"
+      },
+      "Work-Life Balance": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 16.855,
+        "p_value": 0.0,
+        "status": "CRITICAL"
+      },
+      "Job Satisfaction": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 0.0005,
+        "p_value": 0.091255,
+        "status": "GREEN"
+      },
+      "Performance Rating": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 0.0003,
+        "p_value": 0.305269,
+        "status": "GREEN"
+      },
+      "Number of Promotions": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 0.0,
+        "p_value": 0.973497,
+        "status": "GREEN"
+      },
+      "Overtime": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 13.1659,
+        "p_value": 0.0,
+        "status": "CRITICAL"
+      },
+      "Distance from Home": {
+        "type": "Numeric (PSI + KS-Test)",
+        "psi": 0.0008,
+        "p_value": 0.475162,
+        "status": "GREEN"
+      },
+      "Education Level": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 0.0002,
+        "p_value": 0.646499,
+        "status": "GREEN"
+      },
+      "Marital Status": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 0.0,
+        "p_value": 0.804285,
+        "status": "GREEN"
+      },
+      "Number of Dependents": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 0.0009,
+        "p_value": 0.095503,
+        "status": "GREEN"
+      },
+      "Job Level": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 0.0001,
+        "p_value": 0.444065,
+        "status": "GREEN"
+      },
+      "Company Size": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 0.0001,
+        "p_value": 0.591725,
+        "status": "GREEN"
+      },
+      "Company Tenure": {
+        "type": "Numeric (PSI + KS-Test)",
+        "psi": 0.001,
+        "p_value": 0.896969,
+        "status": "GREEN"
+      },
+      "Remote Work": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 0.0,
+        "p_value": 0.99679,
+        "status": "GREEN"
+      },
+      "Leadership Opportunities": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 0.0,
+        "p_value": 0.869086,
+        "status": "GREEN"
+      },
+      "Innovation Opportunities": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 0.0,
+        "p_value": 0.630711,
+        "status": "GREEN"
+      },
+      "Company Reputation": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 0.0003,
+        "p_value": 0.301978,
+        "status": "GREEN"
+      },
+      "Employee Recognition": {
+        "type": "Categorical (Chi2 + PSI)",
+        "psi": 0.0004,
+        "p_value": 0.226063,
+        "status": "GREEN"
+      }
+    },
+    "summary": {
+      "total_features": 22,
+      "green": 19,
+      "warning": 0,
+      "critical": 3
+    }
+  }
+}
